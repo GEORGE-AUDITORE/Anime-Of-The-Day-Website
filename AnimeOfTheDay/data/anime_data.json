@@ -1,0 +1,152 @@
+[
+    {
+        "id": "attack-on-titan",
+        "title": "Attack On Titan",
+        "plot": "In a world where humanity shelters behind towering walls from man-eating Titans, a determined teen joins the elite Survey Corps to fight the giants and uncover the secrets of their origin.",
+        "year": "2013",
+        "genres": ["Action", "Drama", "Fantasy", "Horror"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #E67E22, #B3541E 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/aot-1.jpg",
+            "assets/frames/aot-2.jpg",
+            "assets/frames/aot-3.jpg"
+        ]
+    },
+
+    {
+        "id": "vinland-saga",
+        "title": "Vinland Saga",
+        "plot": "A young man named Thorfinn finds himself in a quest for revenge against the man responsible for a traumatic tragedy in his early life. Firstly indulged in the apparent greatness of war and honor, Thorfinn quickly changes as he endures having to survive alone and then alongside the man he vows to kill, developing conflicting emotions towards the causality of his past and present life.",
+        "year": "2019",
+        "genres": ["Action", "Drama", "History"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #0F3460, #0B2545 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/vs-1.jpg",
+            "assets/frames/vs-2.jpg",
+            "assets/frames/vs-3.jpg"
+        ]
+        
+    },
+
+    {
+        "id": "demon-slayer",
+        "title": "Demon Slayer",
+        "plot": "A family is attacked by demons and only two members survive - Tanjiro and his sister Nezuko, who is turning into a demon slowly. Tanjiro sets out to become a demon slayer to avenge his family and cure his sister.",
+        "year": "2019",
+        "genres": ["Action", "Fantasy", "Thriller"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #14532D, #0F3D22 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/ds-1.jpg",
+            "assets/frames/ds-2.jpg",
+            "assets/frames/ds-3.jpg"
+        ]
+        
+    },
+
+    {
+        "id": "jujutsu-kaisen",
+        "title": "Jujutsu Kaisen",
+        "plot": "A boy swallows a cursed talisman - the finger of a demon - and becomes cursed himself. He enters a shaman's school to be able to locate the demon's other body parts and thus exorcise himself.",
+        "year": "2020",
+        "genres": ["Action", "Fantasy", "Thriller"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #0F3460, #0B2545 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/jjk-1.jpg",
+            "assets/frames/jjk-2.jpg",
+            "assets/frames/jjk-3.jpg"
+        ]
+        
+    },
+
+    {
+        "id": "dress-up-darling",
+        "title": "My Dress-Up Darling",
+        "plot": "High schooler Wakana Gojo cares about one thing: making Hina dolls. With nobody to share his obsession, he has trouble finding friends-or even holding conversation. But after the school's most popular girl, Marin Kitagawa, reveals a secret of her own, he discovers a new purpose for his sewing skills. Together, they'll make her cosplay dreams come true.",
+        "year": "2022",
+        "genres": ["Comedy", "Romance"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #A61E4D, #7A1638 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/ddd-1.jpg",
+            "assets/frames/ddd-2.jpg",
+            "assets/frames/ddd-3.jpg"
+        ]
+        
+    },
+
+    {
+        "id": "one-piece",
+        "title": "One Piece",
+        "plot": "Monkey D. Luffy, a pirate with rubber powers, forms the Straw Hat crew and sails the Grand Line, battling rivals and the World Government on a quest for the legendary treasure One Piece and the title of Pirate King.",
+        "year": "1999",
+        "genres": ["Action", "Comedy", "Drama", "Fantasy"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #0F3460, #0B2545 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+       
+        "frames": [
+            "assets/frames/op-1.jpg",
+            "assets/frames/op-2.jpg",
+            "assets/frames/op-3.jpg"
+        ]
+        
+    },
+
+    {
+        "id": "jojos-p1",
+        "title": "Jojo's Bizzare Adventure: Phantom Blood",
+        "plot": "A rivalry between two heirs to an estate escalates into a supernatural quest when one of them becomes a vampire and the other sets out to stop him.",
+        "year": "2007",
+        "genres": ["Action", "Comedy"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #0F3460, #0B2545 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/jojo1-1.jpg",
+            "assets/frames/jojo1-2.jpg",
+            "assets/frames/jojo1-3.jpg"
+        ]
+        
+    },
+
+    {
+        "id": "oshi-no-ko",
+        "title": "Oshi-No-Ko",
+        "plot": "A doctor and his recently-deceased patient are reborn as twins to a famous Japanese musical idol and navigate the highs and lows of the Japanese entertainment industry as they grow up together through their lives.",
+        "year": "2023",
+        "genres": ["Drama", "Music", "Mystery", "Thriller"],
+        "theme": {
+            "bg": "radial-gradient(circle at top, #0F3460, #0B2545 70%)",
+            "card": "rgba(255,255,255,0.06)"
+        },
+        
+        "frames": [
+            "assets/frames/onk-1.jpg",
+            "assets/frames/onk-2.jpg",
+            "assets/frames/onk-3.jpg"
+        ]
+        
+    }
+]

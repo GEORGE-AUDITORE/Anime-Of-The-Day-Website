@@ -1,0 +1,33 @@
+anime-of-the-day/
+    index.html
+    styles.css
+    app.js
+    data/
+        anime_data.json
+    assets/
+        frames/
+            aot-1.jpg
+            aot-2.jpg
+            aot-3.jpg
+            vs-1.jpg
+            vs-2.jpg
+            vs-3.jpg
+            ds-1.jpg
+            ds-2.jpg
+            ds-3.jpg
+            jjk-1.jpg
+            jjk-2.jpg
+            jjk-3.jpg
+            ddd-1.jpg
+            ddd-2.jpg
+            ddd-3.jpg
+            op-1.jpg
+            op-2.jpg
+            op-3.jpg
+            jojo1-1.jpg
+            jojo1-2.jpg
+            jojo1-3.jpg
+            onk-1.jpg
+            onk-2.jpg
+            onk-3.jpg
+
